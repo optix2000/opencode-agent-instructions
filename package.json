@@ -1,7 +1,7 @@
 {
   "name": "opencode-agent-instructions",
   "version": "0.1.0",
-  "description": "opencode plugin for appending per-agent instruction files",
+  "description": "Native OpenCode V2 plugin for active-agent instruction files",
   "type": "module",
   "main": "src/index.ts",
   "exports": {
@@ -22,11 +22,10 @@
   "engines": {
     "bun": ">=1.0"
   },
-  "peerDependencies": {
-    "@opencode-ai/plugin": "*"
+  "dependencies": {
+    "@opencode/plugin": "2.0.32"
   },
   "devDependencies": {
-    "@opencode-ai/plugin": "1.15.0",
     "@types/bun": "1.3.14",
     "@types/node": "25.8.0",
     "bun": "1.3.14",
