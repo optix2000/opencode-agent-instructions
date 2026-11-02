@@ -53,11 +53,11 @@ For a bundled local install:
 npm ci
 npm run bundle
 config_home="${XDG_CONFIG_HOME:-$HOME/.config}/opencode"
-mkdir -p "$config_home/plugins"
-cp dist/agent-instructions.js "$config_home/plugins/agent-instructions.js"
+mkdir -p "$config_home/plugins/agent-instructions"
+cp dist/agent-instructions.js "$config_home/plugins/agent-instructions/index.js"
 ```
 
-The bundle leaves the public `@opencode/plugin` runtime external. Make `@opencode/plugin@2.0.32` resolvable from your OpenCode config directory (for example, declare it in that directory's `package.json` and install dependencies). Do not register both the bundle and source package. Reload plugins or restart OpenCode after changing registrations.
+The bundle leaves the public `@opencode/plugin` runtime external. Make `@opencode/plugin@2.0.32` resolvable from your OpenCode config directory (for example, declare it in that directory's `package.json` and install dependencies). Do not register both the bundle and source package. Configuration changes reload automatically; use `/reload` to force a full reload if needed.
 
 See the [V2 migration guide](https://opencode.ai/v2/docs/migrate-v1) and [plugin migration guide](https://opencode.ai/v2/docs/build/plugins/migrate-v1).
 
